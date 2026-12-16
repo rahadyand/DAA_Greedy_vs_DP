@@ -46,10 +46,13 @@ P25/P50/P75 use floor division \(\lfloor q\sum_i w_i/100\rfloor\). FIX80 uses ex
 
 Run from the project root using Python 3.10 or later. Reproducibility was checked under Python 3.10.10. The standard library is sufficient. Existing identical files are accepted. An existing file with different bytes causes a clear error.
 
-~~~powershell
-python '.\03 Dataset\dataset_generation.py'
-python '.\03 Dataset\dataset_generation.py' --profile mass_linked_coverage --replicate 1 --output-dir '.\03 Dataset\linked_r001'
-~~~
+
+```powershell
+python Dataset/dataset_generation.py --output-dir Reproduksi/dataset-check
+python Dataset/dataset_generation.py --profile mass_linked_coverage --replicate 1 --output-dir Reproduksi/linked_r001
+```
+
+The `Reproduksi/` directory is a separate folder for repeated dataset generation. Reproduced CSV files are stored there to keep the original historical datasets unchanged.
 
 Seeds for the supplied data are 2026112210, 2026112230, 2026112250 and 2026112300 for \(n=10,30,50,100\). Use \(2026112200+n+1000r+o\), with replicate \(r\) and offset \(o=0\) for baseline or \(1{,}000{,}000\) for `mass_linked_coverage`. Three Python `random.Random` streams use the seed, seed + 200,000,000 and seed + 400,000,000 for needs, package identity and weight, and coverage. In declared category order, generate three need segments per category. Draw urgency and shortage independently and uniformly from integers 1–5 for each cell. Draw a category and segment uniformly for each package, then weight uniformly within its category bounds. Baseline coverage is uniform 1–5. The linked profile uses \(1+\lfloor5(w-\ell)/(h-\ell+1)\rfloor\) with category endpoints \(\ell,h\). This gives a monotone relationship with mass within category. Shared needs introduce dependence within category-segment. Baseline does not force an empirical zero association between weight and total score.
 
