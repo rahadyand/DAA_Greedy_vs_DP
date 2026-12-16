@@ -1,0 +1,51 @@
+dataset_id,package_id,category,package_name,weight_kg,urgency_score,shortage_score,coverage_score,priority_score,data_source_type,scenario_id
+N050-R002-BASE,P001,hygiene,Kit kebersihan (segmen 3),8,3,5,2,340,simulated,S1
+N050-R002-BASE,P002,shelter,Paket hunian darurat (segmen 3),17,5,3,4,420,simulated,S1
+N050-R002-BASE,P003,food,Paket pangan (segmen 2),10,1,2,1,130,simulated,S1
+N050-R002-BASE,P004,food,Paket pangan (segmen 3),4,2,2,5,260,simulated,S1
+N050-R002-BASE,P005,food,Paket pangan (segmen 2),7,1,2,4,190,simulated,S1
+N050-R002-BASE,P006,water,Paket air bersih (segmen 2),19,3,2,3,270,simulated,S1
+N050-R002-BASE,P007,household,Paket perlengkapan rumah tangga (segmen 2),12,3,4,2,310,simulated,S1
+N050-R002-BASE,P008,food,Paket pangan (segmen 1),12,1,2,5,210,simulated,S1
+N050-R002-BASE,P009,hygiene,Kit kebersihan (segmen 1),4,3,4,2,310,simulated,S1
+N050-R002-BASE,P010,water,Paket air bersih (segmen 2),19,3,2,5,310,simulated,S1
+N050-R002-BASE,P011,food,Paket pangan (segmen 1),9,1,2,4,190,simulated,S1
+N050-R002-BASE,P012,hygiene,Kit kebersihan (segmen 2),9,2,5,2,290,simulated,S1
+N050-R002-BASE,P013,household,Paket perlengkapan rumah tangga (segmen 3),13,1,2,2,150,simulated,S1
+N050-R002-BASE,P014,household,Paket perlengkapan rumah tangga (segmen 2),9,3,4,5,370,simulated,S1
+N050-R002-BASE,P015,water,Paket air bersih (segmen 1),20,3,5,2,340,simulated,S1
+N050-R002-BASE,P016,hygiene,Kit kebersihan (segmen 1),11,3,4,1,290,simulated,S1
+N050-R002-BASE,P017,household,Paket perlengkapan rumah tangga (segmen 2),14,3,4,2,310,simulated,S1
+N050-R002-BASE,P018,hygiene,Kit kebersihan (segmen 3),9,3,5,5,400,simulated,S1
+N050-R002-BASE,P019,hygiene,Kit kebersihan (segmen 1),14,3,4,3,330,simulated,S1
+N050-R002-BASE,P020,household,Paket perlengkapan rumah tangga (segmen 3),6,1,2,5,210,simulated,S1
+N050-R002-BASE,P021,household,Paket perlengkapan rumah tangga (segmen 3),5,1,2,4,190,simulated,S1
+N050-R002-BASE,P022,shelter,Paket hunian darurat (segmen 3),15,5,3,2,380,simulated,S1
+N050-R002-BASE,P023,hygiene,Kit kebersihan (segmen 2),4,2,5,2,290,simulated,S1
+N050-R002-BASE,P024,household,Paket perlengkapan rumah tangga (segmen 3),14,1,2,2,150,simulated,S1
+N050-R002-BASE,P025,shelter,Paket hunian darurat (segmen 2),20,3,4,5,370,simulated,S1
+N050-R002-BASE,P026,food,Paket pangan (segmen 1),18,1,2,4,190,simulated,S1
+N050-R002-BASE,P027,shelter,Paket hunian darurat (segmen 1),12,3,1,4,260,simulated,S1
+N050-R002-BASE,P028,water,Paket air bersih (segmen 1),20,3,5,1,320,simulated,S1
+N050-R002-BASE,P029,food,Paket pangan (segmen 3),16,2,2,1,180,simulated,S1
+N050-R002-BASE,P030,household,Paket perlengkapan rumah tangga (segmen 2),13,3,4,4,350,simulated,S1
+N050-R002-BASE,P031,food,Paket pangan (segmen 1),10,1,2,3,170,simulated,S1
+N050-R002-BASE,P032,household,Paket perlengkapan rumah tangga (segmen 2),8,3,4,5,370,simulated,S1
+N050-R002-BASE,P033,water,Paket air bersih (segmen 3),13,1,5,4,280,simulated,S1
+N050-R002-BASE,P034,hygiene,Kit kebersihan (segmen 3),14,3,5,4,380,simulated,S1
+N050-R002-BASE,P035,household,Paket perlengkapan rumah tangga (segmen 1),10,2,3,4,270,simulated,S1
+N050-R002-BASE,P036,hygiene,Kit kebersihan (segmen 1),4,3,4,1,290,simulated,S1
+N050-R002-BASE,P037,shelter,Paket hunian darurat (segmen 2),17,3,4,3,330,simulated,S1
+N050-R002-BASE,P038,shelter,Paket hunian darurat (segmen 3),14,5,3,5,440,simulated,S1
+N050-R002-BASE,P039,food,Paket pangan (segmen 3),17,2,2,4,240,simulated,S1
+N050-R002-BASE,P040,hygiene,Kit kebersihan (segmen 2),3,2,5,3,310,simulated,S1
+N050-R002-BASE,P041,hygiene,Kit kebersihan (segmen 3),8,3,5,1,320,simulated,S1
+N050-R002-BASE,P042,household,Paket perlengkapan rumah tangga (segmen 1),3,2,3,2,230,simulated,S1
+N050-R002-BASE,P043,water,Paket air bersih (segmen 2),15,3,2,1,230,simulated,S1
+N050-R002-BASE,P044,hygiene,Kit kebersihan (segmen 3),11,3,5,3,360,simulated,S1
+N050-R002-BASE,P045,shelter,Paket hunian darurat (segmen 2),23,3,4,3,330,simulated,S1
+N050-R002-BASE,P046,water,Paket air bersih (segmen 3),8,1,5,5,300,simulated,S1
+N050-R002-BASE,P047,water,Paket air bersih (segmen 2),7,3,2,3,270,simulated,S1
+N050-R002-BASE,P048,water,Paket air bersih (segmen 1),9,3,5,1,320,simulated,S1
+N050-R002-BASE,P049,hygiene,Kit kebersihan (segmen 1),9,3,4,5,370,simulated,S1
+N050-R002-BASE,P050,shelter,Paket hunian darurat (segmen 2),10,3,4,5,370,simulated,S1

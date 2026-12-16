@@ -1,0 +1,77 @@
+{
+  "run_id": "daa-pilot-v2",
+  "mode": "pilot",
+  "started_at_asia_jakarta": "2026-11-22T15:35:17+07:00",
+  "repetitions": 5,
+  "warmups": 2,
+  "batch_size": 1,
+  "quartiles": "statistics.quantiles(n=4, method='inclusive'); IQR=Q3-Q1",
+  "order": "alternate each round and also alternate starting solver by scenario index",
+  "interval": "solver call only, including sorting or allocation/fill/reconstruction and response",
+  "environment": {
+    "python": "3.10.10 (tags/v3.10.10:aad5f6a, Feb  7 2023, 17:20:36) [MSC v.1929 64 bit (AMD64)]",
+    "os": "Windows-10-10.0.26300-SP0",
+    "cpu": "12th Gen Intel(R) Core(TM) i5-12450HX",
+    "logical_processors": 12,
+    "ram_bytes": 12578578432,
+    "pointer_bits": 64,
+    "dp_cell_bytes": 4,
+    "gc_enabled": true,
+    "timer": {
+      "implementation": "QueryPerformanceCounter()",
+      "monotonic": true,
+      "adjustable": false,
+      "resolution": 1e-07
+    }
+  },
+  "command": [
+    "python",
+    "05 Source Code/run_experiments.py",
+    "--mode",
+    "pilot",
+    "--repetitions",
+    "5",
+    "--run-id",
+    "daa-pilot-v2",
+    "--output-dir",
+    "07 Experiment Results/verification_v2/pilot"
+  ],
+  "input_sha256": {
+    "Dataset": {
+      "experimental_scenarios.csv": "33dda79a674989c784039eecc4526b62aa319d1d575cab2af7e7e055fdaa59a9",
+      "dataset_10.csv": "fe156607e6a8db41216fc5de0e2c9b21866df7ff7840c88359e7658534404185",
+      "dataset_30.csv": "6b2ec3306bdf42c8c750736d97a2f7d37436c589d2d9f2e51860ce4048eb8d1a",
+      "dataset_50.csv": "7ec4fb226422ed584d369d64503cfff132c9773c9e6bd283f915c0b45f021fe9",
+      "dataset_100.csv": "e39bdc3c0a7dd522669ab2153b450cb3c6a969208393a47f320ca785a4fc2e97"
+    }
+  },
+  "generator_sha256": "445960c58062b4178f96c5593cb769b517591fc0a02f8d13b097d1b0e559ed04",
+  "source_sha256": {
+    "analyze_results.py": "a4fdcd7117f482d64f6e4961b94cadd3d59fe7a330338cb07265f90856300ef3",
+    "brute_force.py": "9331866a31370bd2b99cfc64edde63e190aaa7087f20b7c8854c6ba4f36074cd",
+    "data_loader.py": "3ac9c6fd92752c760dc4705789767aaa55b7078fdef7a7447b08b4defa588627",
+    "dynamic_programming.py": "3bc4c79cdf876ab83508bf4129a0316a982d3f5ed54f15a0750b22d627279197",
+    "greedy.py": "0db3d22402e05b22ab8018ddf3fb8ef608056744ee6e65f4426da8bd5ab22357",
+    "main.py": "35a3cebc1f513cbc18db05defe10a091d397bbe3a55b721adeb42051dc969a63",
+    "metrics.py": "04043deb9390a0d0f10404e937baa22a15e605cd6778f4528d948fc74232c595",
+    "run_experiments.py": "10b92beb3c850b3e1aee288b7d41e734fc322c92276d476954fa1397c0d0ddbe"
+  },
+  "finished_at_asia_jakarta": "2026-11-22T15:35:17+07:00",
+  "attempted": 48,
+  "passed": 48,
+  "timing_observations": 480,
+  "memory_observations": 0,
+  "memory_failed": 0,
+  "distribution_note": "Distribution copy. Interpreter path redacted and input path keys relocated. Historical source_sha256 retained.",
+  "original_manifest_sha256": "d9e3a0d3250c209aec70e8cfa7ecdf5b2226228b45cfee562c0fd5d6d0c59d9d",
+  "distributed_source_sha256": {
+    "analyze_results.py": "ce5f5fb369813b3caadf1dd5167123592c264f7824163fa8a14167c42141a357",
+    "brute_force.py": "9331866a31370bd2b99cfc64edde63e190aaa7087f20b7c8854c6ba4f36074cd",
+    "data_loader.py": "153fea3c2165688edba927d080fd452281092c7c058c1a728580a4a48844e944",
+    "dynamic_programming.py": "3bc4c79cdf876ab83508bf4129a0316a982d3f5ed54f15a0750b22d627279197",
+    "greedy.py": "0db3d22402e05b22ab8018ddf3fb8ef608056744ee6e65f4426da8bd5ab22357",
+    "main.py": "35a3cebc1f513cbc18db05defe10a091d397bbe3a55b721adeb42051dc969a63",
+    "metrics.py": "04043deb9390a0d0f10404e937baa22a15e605cd6778f4528d948fc74232c595",
+    "run_experiments.py": "b91d58e5dbbb4e0fd289de20e60940c35746b42aee5a7a60b763251cac7b26b5"
+  }
+}

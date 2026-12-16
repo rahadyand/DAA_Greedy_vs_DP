@@ -1,0 +1,101 @@
+dataset_id,package_id,category,package_name,weight_kg,urgency_score,shortage_score,coverage_score,priority_score,data_source_type,scenario_id
+N100-R002-LINK,P001,food,Paket pangan (segmen 3),17,4,5,5,450,simulated,S1
+N100-R002-LINK,P002,hygiene,Kit kebersihan (segmen 3),9,3,1,3,240,simulated,S1
+N100-R002-LINK,P003,household,Paket perlengkapan rumah tangga (segmen 2),5,4,2,1,280,simulated,S1
+N100-R002-LINK,P004,shelter,Paket hunian darurat (segmen 2),19,3,1,4,260,simulated,S1
+N100-R002-LINK,P005,food,Paket pangan (segmen 1),7,3,1,2,220,simulated,S1
+N100-R002-LINK,P006,food,Paket pangan (segmen 3),9,4,5,2,390,simulated,S1
+N100-R002-LINK,P007,shelter,Paket hunian darurat (segmen 3),14,3,1,2,220,simulated,S1
+N100-R002-LINK,P008,hygiene,Kit kebersihan (segmen 2),5,5,1,1,300,simulated,S1
+N100-R002-LINK,P009,shelter,Paket hunian darurat (segmen 3),19,3,1,4,260,simulated,S1
+N100-R002-LINK,P010,household,Paket perlengkapan rumah tangga (segmen 1),15,2,5,5,350,simulated,S1
+N100-R002-LINK,P011,shelter,Paket hunian darurat (segmen 3),19,3,1,4,260,simulated,S1
+N100-R002-LINK,P012,food,Paket pangan (segmen 2),12,3,3,3,300,simulated,S1
+N100-R002-LINK,P013,hygiene,Kit kebersihan (segmen 3),4,3,1,1,200,simulated,S1
+N100-R002-LINK,P014,shelter,Paket hunian darurat (segmen 2),23,3,1,5,280,simulated,S1
+N100-R002-LINK,P015,shelter,Paket hunian darurat (segmen 2),21,3,1,4,260,simulated,S1
+N100-R002-LINK,P016,water,Paket air bersih (segmen 2),17,5,1,4,360,simulated,S1
+N100-R002-LINK,P017,hygiene,Kit kebersihan (segmen 2),5,5,1,1,300,simulated,S1
+N100-R002-LINK,P018,shelter,Paket hunian darurat (segmen 3),20,3,1,4,260,simulated,S1
+N100-R002-LINK,P019,shelter,Paket hunian darurat (segmen 1),23,3,4,5,370,simulated,S1
+N100-R002-LINK,P020,food,Paket pangan (segmen 3),16,4,5,5,450,simulated,S1
+N100-R002-LINK,P021,hygiene,Kit kebersihan (segmen 1),13,4,1,5,330,simulated,S1
+N100-R002-LINK,P022,hygiene,Kit kebersihan (segmen 3),11,3,1,4,260,simulated,S1
+N100-R002-LINK,P023,shelter,Paket hunian darurat (segmen 3),17,3,1,3,240,simulated,S1
+N100-R002-LINK,P024,shelter,Paket hunian darurat (segmen 2),22,3,1,5,280,simulated,S1
+N100-R002-LINK,P025,water,Paket air bersih (segmen 3),13,1,3,3,200,simulated,S1
+N100-R002-LINK,P026,household,Paket perlengkapan rumah tangga (segmen 3),15,4,5,5,450,simulated,S1
+N100-R002-LINK,P027,water,Paket air bersih (segmen 1),10,1,4,2,210,simulated,S1
+N100-R002-LINK,P028,food,Paket pangan (segmen 3),13,4,5,4,430,simulated,S1
+N100-R002-LINK,P029,food,Paket pangan (segmen 3),13,4,5,4,430,simulated,S1
+N100-R002-LINK,P030,water,Paket air bersih (segmen 2),9,5,1,2,320,simulated,S1
+N100-R002-LINK,P031,shelter,Paket hunian darurat (segmen 3),17,3,1,3,240,simulated,S1
+N100-R002-LINK,P032,shelter,Paket hunian darurat (segmen 3),11,3,1,1,200,simulated,S1
+N100-R002-LINK,P033,household,Paket perlengkapan rumah tangga (segmen 1),15,2,5,5,350,simulated,S1
+N100-R002-LINK,P034,food,Paket pangan (segmen 1),18,3,1,5,280,simulated,S1
+N100-R002-LINK,P035,hygiene,Kit kebersihan (segmen 1),12,4,1,4,310,simulated,S1
+N100-R002-LINK,P036,household,Paket perlengkapan rumah tangga (segmen 3),14,4,5,4,430,simulated,S1
+N100-R002-LINK,P037,shelter,Paket hunian darurat (segmen 1),19,3,4,4,350,simulated,S1
+N100-R002-LINK,P038,shelter,Paket hunian darurat (segmen 1),9,3,4,1,290,simulated,S1
+N100-R002-LINK,P039,shelter,Paket hunian darurat (segmen 3),14,3,1,2,220,simulated,S1
+N100-R002-LINK,P040,water,Paket air bersih (segmen 3),12,1,3,3,200,simulated,S1
+N100-R002-LINK,P041,hygiene,Kit kebersihan (segmen 3),7,3,1,2,220,simulated,S1
+N100-R002-LINK,P042,household,Paket perlengkapan rumah tangga (segmen 3),12,4,5,4,430,simulated,S1
+N100-R002-LINK,P043,hygiene,Kit kebersihan (segmen 3),3,3,1,1,200,simulated,S1
+N100-R002-LINK,P044,food,Paket pangan (segmen 3),14,4,5,4,430,simulated,S1
+N100-R002-LINK,P045,hygiene,Kit kebersihan (segmen 1),12,4,1,4,310,simulated,S1
+N100-R002-LINK,P046,household,Paket perlengkapan rumah tangga (segmen 3),4,4,5,1,370,simulated,S1
+N100-R002-LINK,P047,water,Paket air bersih (segmen 2),20,5,1,5,380,simulated,S1
+N100-R002-LINK,P048,hygiene,Kit kebersihan (segmen 2),6,5,1,2,320,simulated,S1
+N100-R002-LINK,P049,hygiene,Kit kebersihan (segmen 2),5,5,1,1,300,simulated,S1
+N100-R002-LINK,P050,hygiene,Kit kebersihan (segmen 3),11,3,1,4,260,simulated,S1
+N100-R002-LINK,P051,shelter,Paket hunian darurat (segmen 3),17,3,1,3,240,simulated,S1
+N100-R002-LINK,P052,household,Paket perlengkapan rumah tangga (segmen 1),8,2,5,2,290,simulated,S1
+N100-R002-LINK,P053,water,Paket air bersih (segmen 1),7,1,4,1,190,simulated,S1
+N100-R002-LINK,P054,hygiene,Kit kebersihan (segmen 1),5,4,1,1,250,simulated,S1
+N100-R002-LINK,P055,shelter,Paket hunian darurat (segmen 1),15,3,4,3,330,simulated,S1
+N100-R002-LINK,P056,water,Paket air bersih (segmen 3),16,1,3,4,220,simulated,S1
+N100-R002-LINK,P057,food,Paket pangan (segmen 1),11,3,1,3,240,simulated,S1
+N100-R002-LINK,P058,shelter,Paket hunian darurat (segmen 1),21,3,4,4,350,simulated,S1
+N100-R002-LINK,P059,water,Paket air bersih (segmen 3),18,1,3,5,240,simulated,S1
+N100-R002-LINK,P060,shelter,Paket hunian darurat (segmen 3),16,3,1,3,240,simulated,S1
+N100-R002-LINK,P061,household,Paket perlengkapan rumah tangga (segmen 3),8,4,5,2,390,simulated,S1
+N100-R002-LINK,P062,household,Paket perlengkapan rumah tangga (segmen 1),11,2,5,3,310,simulated,S1
+N100-R002-LINK,P063,shelter,Paket hunian darurat (segmen 3),24,3,1,5,280,simulated,S1
+N100-R002-LINK,P064,hygiene,Kit kebersihan (segmen 2),8,5,1,3,340,simulated,S1
+N100-R002-LINK,P065,shelter,Paket hunian darurat (segmen 2),21,3,1,4,260,simulated,S1
+N100-R002-LINK,P066,water,Paket air bersih (segmen 1),7,1,4,1,190,simulated,S1
+N100-R002-LINK,P067,shelter,Paket hunian darurat (segmen 3),20,3,1,4,260,simulated,S1
+N100-R002-LINK,P068,household,Paket perlengkapan rumah tangga (segmen 3),9,4,5,3,410,simulated,S1
+N100-R002-LINK,P069,household,Paket perlengkapan rumah tangga (segmen 3),10,4,5,3,410,simulated,S1
+N100-R002-LINK,P070,household,Paket perlengkapan rumah tangga (segmen 3),4,4,5,1,370,simulated,S1
+N100-R002-LINK,P071,hygiene,Kit kebersihan (segmen 3),10,3,1,3,240,simulated,S1
+N100-R002-LINK,P072,food,Paket pangan (segmen 1),12,3,1,3,240,simulated,S1
+N100-R002-LINK,P073,hygiene,Kit kebersihan (segmen 2),3,5,1,1,300,simulated,S1
+N100-R002-LINK,P074,shelter,Paket hunian darurat (segmen 3),24,3,1,5,280,simulated,S1
+N100-R002-LINK,P075,hygiene,Kit kebersihan (segmen 3),4,3,1,1,200,simulated,S1
+N100-R002-LINK,P076,food,Paket pangan (segmen 3),18,4,5,5,450,simulated,S1
+N100-R002-LINK,P077,food,Paket pangan (segmen 3),11,4,5,3,410,simulated,S1
+N100-R002-LINK,P078,hygiene,Kit kebersihan (segmen 3),10,3,1,3,240,simulated,S1
+N100-R002-LINK,P079,hygiene,Kit kebersihan (segmen 1),3,4,1,1,250,simulated,S1
+N100-R002-LINK,P080,water,Paket air bersih (segmen 1),6,1,4,1,190,simulated,S1
+N100-R002-LINK,P081,shelter,Paket hunian darurat (segmen 2),9,3,1,1,200,simulated,S1
+N100-R002-LINK,P082,water,Paket air bersih (segmen 2),17,5,1,4,360,simulated,S1
+N100-R002-LINK,P083,water,Paket air bersih (segmen 1),8,1,4,1,190,simulated,S1
+N100-R002-LINK,P084,shelter,Paket hunian darurat (segmen 3),10,3,1,1,200,simulated,S1
+N100-R002-LINK,P085,food,Paket pangan (segmen 3),17,4,5,5,450,simulated,S1
+N100-R002-LINK,P086,water,Paket air bersih (segmen 1),20,1,4,5,270,simulated,S1
+N100-R002-LINK,P087,household,Paket perlengkapan rumah tangga (segmen 1),7,2,5,2,290,simulated,S1
+N100-R002-LINK,P088,shelter,Paket hunian darurat (segmen 3),17,3,1,3,240,simulated,S1
+N100-R002-LINK,P089,hygiene,Kit kebersihan (segmen 1),10,4,1,3,290,simulated,S1
+N100-R002-LINK,P090,household,Paket perlengkapan rumah tangga (segmen 2),9,4,2,3,320,simulated,S1
+N100-R002-LINK,P091,shelter,Paket hunian darurat (segmen 1),19,3,4,4,350,simulated,S1
+N100-R002-LINK,P092,shelter,Paket hunian darurat (segmen 2),22,3,1,5,280,simulated,S1
+N100-R002-LINK,P093,water,Paket air bersih (segmen 1),12,1,4,3,230,simulated,S1
+N100-R002-LINK,P094,food,Paket pangan (segmen 1),10,3,1,3,240,simulated,S1
+N100-R002-LINK,P095,water,Paket air bersih (segmen 1),19,1,4,5,270,simulated,S1
+N100-R002-LINK,P096,water,Paket air bersih (segmen 2),17,5,1,4,360,simulated,S1
+N100-R002-LINK,P097,water,Paket air bersih (segmen 1),7,1,4,1,190,simulated,S1
+N100-R002-LINK,P098,water,Paket air bersih (segmen 2),18,5,1,5,380,simulated,S1
+N100-R002-LINK,P099,hygiene,Kit kebersihan (segmen 3),14,3,1,5,280,simulated,S1
+N100-R002-LINK,P100,shelter,Paket hunian darurat (segmen 2),12,3,1,2,220,simulated,S1

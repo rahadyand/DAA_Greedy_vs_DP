@@ -1,0 +1,11 @@
+dataset_id,package_id,category,package_name,weight_kg,urgency_score,shortage_score,coverage_score,priority_score,data_source_type,scenario_id
+N010-R004-LINK,P001,water,Paket air bersih (segmen 2),15,1,3,4,220,simulated,S1
+N010-R004-LINK,P002,water,Paket air bersih (segmen 2),10,1,3,2,180,simulated,S1
+N010-R004-LINK,P003,household,Paket perlengkapan rumah tangga (segmen 1),4,4,5,1,370,simulated,S1
+N010-R004-LINK,P004,household,Paket perlengkapan rumah tangga (segmen 2),12,5,2,4,390,simulated,S1
+N010-R004-LINK,P005,water,Paket air bersih (segmen 3),12,3,5,3,360,simulated,S1
+N010-R004-LINK,P006,hygiene,Kit kebersihan (segmen 3),11,1,2,4,190,simulated,S1
+N010-R004-LINK,P007,hygiene,Kit kebersihan (segmen 1),11,2,4,4,300,simulated,S1
+N010-R004-LINK,P008,hygiene,Kit kebersihan (segmen 3),14,1,2,5,210,simulated,S1
+N010-R004-LINK,P009,shelter,Paket hunian darurat (segmen 3),20,1,5,4,280,simulated,S1
+N010-R004-LINK,P010,shelter,Paket hunian darurat (segmen 1),8,3,2,1,230,simulated,S1

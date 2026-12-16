@@ -1,0 +1,92 @@
+{
+  "primary": {
+    "scenarios": 48,
+    "independent_sets": 4,
+    "matched": 10,
+    "median_gap_pct": 0.6099097048334472,
+    "max_gap_pct": 5.217391304347826
+  },
+  "primary_by_n": {
+    "10": {
+      "scenarios": 12,
+      "independent_sets": 1,
+      "matched": 2,
+      "median_gap_pct": 2.4117549117549117,
+      "max_gap_pct": 5.217391304347826
+    },
+    "30": {
+      "scenarios": 12,
+      "independent_sets": 1,
+      "matched": 2,
+      "median_gap_pct": 0.6099097048334472,
+      "max_gap_pct": 2.2346368715083798
+    },
+    "50": {
+      "scenarios": 12,
+      "independent_sets": 1,
+      "matched": 0,
+      "median_gap_pct": 1.4101991161428074,
+      "max_gap_pct": 4.8076923076923075
+    },
+    "100": {
+      "scenarios": 12,
+      "independent_sets": 1,
+      "matched": 6,
+      "median_gap_pct": 0.05886970172684458,
+      "max_gap_pct": 0.38639876352395675
+    }
+  },
+  "by_rule": {
+    "P25": {
+      "scenarios": 12,
+      "independent_sets": 4,
+      "matched": 1,
+      "median_gap_pct": 1.578059896628829,
+      "max_gap_pct": 5.0359712230215825
+    },
+    "P50": {
+      "scenarios": 12,
+      "independent_sets": 4,
+      "matched": 1,
+      "median_gap_pct": 0.8406822241784944,
+      "max_gap_pct": 5.217391304347826
+    },
+    "P75": {
+      "scenarios": 12,
+      "independent_sets": 4,
+      "matched": 4,
+      "median_gap_pct": 0.4134960597918125,
+      "max_gap_pct": 2.2346368715083798
+    },
+    "FIX80": {
+      "scenarios": 12,
+      "independent_sets": 4,
+      "matched": 4,
+      "median_gap_pct": 0.434091916654352,
+      "max_gap_pct": 4.8076923076923075
+    }
+  },
+  "additional_replications": {
+    "scenarios": 432,
+    "independent_sets": 36,
+    "matched": 148,
+    "median_gap_pct": 0.4646238405386999,
+    "max_gap_pct": 10.476190476190476
+  },
+  "combined_by_profile": {
+    "baseline": {
+      "scenarios": 240,
+      "independent_sets": 20,
+      "matched": 73,
+      "median_gap_pct": 0.48319701280227595,
+      "max_gap_pct": 10.476190476190476
+    },
+    "mass_linked_coverage": {
+      "scenarios": 240,
+      "independent_sets": 20,
+      "matched": 85,
+      "median_gap_pct": 0.4769290951765798,
+      "max_gap_pct": 7.894736842105263
+    }
+  }
+}

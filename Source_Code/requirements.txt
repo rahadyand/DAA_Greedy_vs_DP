@@ -1,0 +1,3 @@
+# Solvers, runner and tests use the Python standard library.
+# Required only for analysis and PNG charts.
+matplotlib==3.10.0

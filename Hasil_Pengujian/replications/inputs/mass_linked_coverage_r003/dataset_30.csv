@@ -1,0 +1,31 @@
+dataset_id,package_id,category,package_name,weight_kg,urgency_score,shortage_score,coverage_score,priority_score,data_source_type,scenario_id
+N030-R003-LINK,P001,food,Paket pangan (segmen 2),10,2,1,3,190,simulated,S1
+N030-R003-LINK,P002,shelter,Paket hunian darurat (segmen 2),23,5,2,5,410,simulated,S1
+N030-R003-LINK,P003,shelter,Paket hunian darurat (segmen 3),21,1,2,4,190,simulated,S1
+N030-R003-LINK,P004,food,Paket pangan (segmen 2),9,2,1,2,170,simulated,S1
+N030-R003-LINK,P005,food,Paket pangan (segmen 3),17,1,1,5,180,simulated,S1
+N030-R003-LINK,P006,shelter,Paket hunian darurat (segmen 3),21,1,2,4,190,simulated,S1
+N030-R003-LINK,P007,hygiene,Kit kebersihan (segmen 1),4,4,5,1,370,simulated,S1
+N030-R003-LINK,P008,food,Paket pangan (segmen 2),8,2,1,2,170,simulated,S1
+N030-R003-LINK,P009,shelter,Paket hunian darurat (segmen 2),14,5,2,2,350,simulated,S1
+N030-R003-LINK,P010,hygiene,Kit kebersihan (segmen 1),10,4,5,3,410,simulated,S1
+N030-R003-LINK,P011,household,Paket perlengkapan rumah tangga (segmen 2),14,4,2,4,340,simulated,S1
+N030-R003-LINK,P012,water,Paket air bersih (segmen 3),10,2,1,2,170,simulated,S1
+N030-R003-LINK,P013,hygiene,Kit kebersihan (segmen 3),4,3,4,1,290,simulated,S1
+N030-R003-LINK,P014,household,Paket perlengkapan rumah tangga (segmen 2),6,4,2,2,300,simulated,S1
+N030-R003-LINK,P015,hygiene,Kit kebersihan (segmen 1),5,4,5,1,370,simulated,S1
+N030-R003-LINK,P016,water,Paket air bersih (segmen 3),10,2,1,2,170,simulated,S1
+N030-R003-LINK,P017,hygiene,Kit kebersihan (segmen 2),3,4,2,1,280,simulated,S1
+N030-R003-LINK,P018,household,Paket perlengkapan rumah tangga (segmen 2),13,4,2,4,340,simulated,S1
+N030-R003-LINK,P019,food,Paket pangan (segmen 2),11,2,1,3,190,simulated,S1
+N030-R003-LINK,P020,water,Paket air bersih (segmen 2),7,3,1,1,200,simulated,S1
+N030-R003-LINK,P021,shelter,Paket hunian darurat (segmen 2),11,5,2,1,330,simulated,S1
+N030-R003-LINK,P022,hygiene,Kit kebersihan (segmen 2),12,4,2,4,340,simulated,S1
+N030-R003-LINK,P023,food,Paket pangan (segmen 2),11,2,1,3,190,simulated,S1
+N030-R003-LINK,P024,hygiene,Kit kebersihan (segmen 1),8,4,5,3,410,simulated,S1
+N030-R003-LINK,P025,hygiene,Kit kebersihan (segmen 2),5,4,2,1,280,simulated,S1
+N030-R003-LINK,P026,shelter,Paket hunian darurat (segmen 2),11,5,2,1,330,simulated,S1
+N030-R003-LINK,P027,food,Paket pangan (segmen 1),7,1,4,2,210,simulated,S1
+N030-R003-LINK,P028,shelter,Paket hunian darurat (segmen 3),21,1,2,4,190,simulated,S1
+N030-R003-LINK,P029,hygiene,Kit kebersihan (segmen 1),12,4,5,4,430,simulated,S1
+N030-R003-LINK,P030,hygiene,Kit kebersihan (segmen 3),12,3,4,4,350,simulated,S1

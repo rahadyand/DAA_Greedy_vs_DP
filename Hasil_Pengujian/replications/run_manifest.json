@@ -1,0 +1,131 @@
+{
+  "run_id": "daa-replications-v2",
+  "mode": "replications",
+  "started_at_asia_jakarta": "2026-11-22T15:35:34+07:00",
+  "repetitions": 20,
+  "warmups": 2,
+  "batch_size": 1,
+  "quartiles": "statistics.quantiles(n=4, method='inclusive'); IQR=Q3-Q1",
+  "order": "alternate each round and also alternate starting solver by scenario index",
+  "interval": "solver call only, including sorting or allocation/fill/reconstruction and response",
+  "environment": {
+    "python": "3.10.10 (tags/v3.10.10:aad5f6a, Feb  7 2023, 17:20:36) [MSC v.1929 64 bit (AMD64)]",
+    "os": "Windows-10-10.0.26300-SP0",
+    "cpu": "12th Gen Intel(R) Core(TM) i5-12450HX",
+    "logical_processors": 12,
+    "ram_bytes": 12578578432,
+    "pointer_bits": 64,
+    "dp_cell_bytes": 4,
+    "gc_enabled": true,
+    "timer": {
+      "implementation": "QueryPerformanceCounter()",
+      "monotonic": true,
+      "adjustable": false,
+      "resolution": 1e-07
+    }
+  },
+  "command": [
+    "python",
+    "05 Source Code/run_experiments.py",
+    "--mode",
+    "replications",
+    "--run-id",
+    "daa-replications-v2",
+    "--output-dir",
+    "07 Experiment Results/verification_v2/replications"
+  ],
+  "input_sha256": {
+    "Hasil_Pengujian/replications/inputs/baseline_r001": {
+      "experimental_scenarios.csv": "81898b85e51f00a20febaca2122556c2384cdcb7567abd8ac023e08f176fe901",
+      "dataset_10.csv": "4f61c68b24fbcd0607997cc3967716f6f04330ab27b709845772f71ee6cf1930",
+      "dataset_30.csv": "7749cdbd87671bf21697bc206339447740ef16fcc8b2d27aff196c134f373826",
+      "dataset_50.csv": "de31e916a819e4e04362714c796f8255dbb49cc5f76d93228b9aa196847816a8",
+      "dataset_100.csv": "f06d741d54b1d8f23f4ba7311aa49afb807ad7bd436fd0cb21e58a0fe432558f"
+    },
+    "Hasil_Pengujian/replications/inputs/baseline_r002": {
+      "experimental_scenarios.csv": "3c80bb1c8d64367b85db586aecbe1c22cd21bf5666a2d25a8b789a2fe6c02be4",
+      "dataset_10.csv": "a687b63905b3b17c15395d5d4c03e2d5395ff660fabc52e5ba6ee1290fe7932b",
+      "dataset_30.csv": "83327e82cedb231c104fd4982a66c7be70c6cae58254f3a5aeff272a69f77af2",
+      "dataset_50.csv": "0d7109880630f3f257f99f45cb434131e4e4586735049f740a2be18c89f8f407",
+      "dataset_100.csv": "2709839c15bcb180f77a553794f50f6fa0f891b8e7ce2af870042ecd18d7f937"
+    },
+    "Hasil_Pengujian/replications/inputs/baseline_r003": {
+      "experimental_scenarios.csv": "4469b1a68eebd481152ba41fecf14362ebf56d7033fd13937e318d25a40270c6",
+      "dataset_10.csv": "3ab43343a7c382fbb074dd720bc197e962d965dec694a4b3289137303898c390",
+      "dataset_30.csv": "b9b77ace848c67218f66183902e6c6c61a56a5031b0b210cd2cfb305931b828c",
+      "dataset_50.csv": "9f48a61f7688977c26baf1d2777091c17c89efb452b1439cc642aee18c8e812e",
+      "dataset_100.csv": "b5ef583d34c5bb73566934b1f66586bbfb86d1329d763ad46f5f55846d4c8a35"
+    },
+    "Hasil_Pengujian/replications/inputs/baseline_r004": {
+      "experimental_scenarios.csv": "3a9db45b337b692bedd810a1c29a04c4e03a231b492f8c4ac181363f932f359c",
+      "dataset_10.csv": "1ae17e0c5d53e654e08dd92d5b5132184886549b9c18c200b4f5dfa6155434d1",
+      "dataset_30.csv": "ed89c48e6b0940256c5042bb009166553c704f3e6d6f7e3709ca389f3911b312",
+      "dataset_50.csv": "1149b5c957c993f3bf67f5babb255c72d4da086a5033fbef26d1a9676a00c9c4",
+      "dataset_100.csv": "8e730024d574aed949f6e4741ed6aa9d8d5523493cf3f5c70a592addf0e829bc"
+    },
+    "Hasil_Pengujian/replications/inputs/mass_linked_coverage_r000": {
+      "experimental_scenarios.csv": "ba18fbd1c305c6fe24141d997da8ea0b9fdae3c7da1b5f11808fddc6a346e77e",
+      "dataset_10.csv": "49e709e29b77fe5bebfe6faf508524a48132e231a791d0bfc51cae04ad988fb0",
+      "dataset_30.csv": "4e0b3061d8f262d7e5b21c45367d62afcba0099d59247ba7f59576c574712efd",
+      "dataset_50.csv": "e3415d1ad25cf766476485a2769ab08d956fa63dc9c2d1ee16f8f912964069f3",
+      "dataset_100.csv": "b044f2d96dda270300ee2c1c761e5868239766bc04a43bd33ef5fc60516ad1fe"
+    },
+    "Hasil_Pengujian/replications/inputs/mass_linked_coverage_r001": {
+      "experimental_scenarios.csv": "29bf283464862a4671fa4021d40c95b81b75a4a3ccb3d4ba6debb7a54cc13070",
+      "dataset_10.csv": "16eb0c5b48b18964e0c058cb962238e4d36103ccb5bf9b2dcca3d2bf3646fc5f",
+      "dataset_30.csv": "4cc01d972453b882b1cb08011c38b45c2cccf528b4569aa3b5fbf6640b6da988",
+      "dataset_50.csv": "171d3b629f6e00614fd0e2074617a3894a2a230e14641320efb9731ff62d4e03",
+      "dataset_100.csv": "45bb528de19a65177440531c260a5f37508df970bcbf764c3e08f8548a906d92"
+    },
+    "Hasil_Pengujian/replications/inputs/mass_linked_coverage_r002": {
+      "experimental_scenarios.csv": "39b1354365dcbf06ca08efb2db36c0c6f731c069cf3ae20c7cc7a7ebd1c5ee89",
+      "dataset_10.csv": "cd8007fa7ef283b39d25ab2f86dd32e655fb7d21030b854c5c29bd975a9797c1",
+      "dataset_30.csv": "2e063dcce707f44b90d21423d91563258b1e0c17dce1ebf8b73b628557bb1bc6",
+      "dataset_50.csv": "d15d7ff7e39fa01b585b08b4d597edd0e2055ecd6cdf6ed56beedb17e150ac1b",
+      "dataset_100.csv": "c6bbb1863805c651e63a0c61286023dc48941915f09afc8c634565c72275e763"
+    },
+    "Hasil_Pengujian/replications/inputs/mass_linked_coverage_r003": {
+      "experimental_scenarios.csv": "e95ceac7561a9f4d675dbf941bf353ee060611d7ec2c484f44fc8752c261426c",
+      "dataset_10.csv": "87257efd9863869c4c202b497e3cab4b66d06ada9701f814a49ac54367585215",
+      "dataset_30.csv": "a915f031d00d3dee8243ac53c88c257b5ba2748fd9bdb7939f703582e9482adc",
+      "dataset_50.csv": "89a4689f2b31407de9a56927f0eb91de846d6d4d3f0828e028efbcc19496bcaa",
+      "dataset_100.csv": "6e866dab96b1d4aca2d45e9e78d5227bb18387f1c62aed66de797e4764fa72ce"
+    },
+    "Hasil_Pengujian/replications/inputs/mass_linked_coverage_r004": {
+      "experimental_scenarios.csv": "afee3ad01ffc388223e2f715f315ec12cdcf4c8d91394279906e259075a3226c",
+      "dataset_10.csv": "a47440460a254f238fe17dd4754b21b6b69e9170878331ffa5ae92f0ede32a61",
+      "dataset_30.csv": "37f0338e1928f13271e760cc1568443f358838e2c924c3d2f34f4fd9d70d75fc",
+      "dataset_50.csv": "93984d0685d2d757723a33597cfe8ca29a18deb36e1117d9564ad0058e94c3c1",
+      "dataset_100.csv": "1280ea65ca65f1c9181f3315576a22c6a3c3505edbc6fd0324b4e159a1b9b8f2"
+    }
+  },
+  "generator_sha256": "445960c58062b4178f96c5593cb769b517591fc0a02f8d13b097d1b0e559ed04",
+  "source_sha256": {
+    "analyze_results.py": "a4fdcd7117f482d64f6e4961b94cadd3d59fe7a330338cb07265f90856300ef3",
+    "brute_force.py": "9331866a31370bd2b99cfc64edde63e190aaa7087f20b7c8854c6ba4f36074cd",
+    "data_loader.py": "3ac9c6fd92752c760dc4705789767aaa55b7078fdef7a7447b08b4defa588627",
+    "dynamic_programming.py": "3bc4c79cdf876ab83508bf4129a0316a982d3f5ed54f15a0750b22d627279197",
+    "greedy.py": "0db3d22402e05b22ab8018ddf3fb8ef608056744ee6e65f4426da8bd5ab22357",
+    "main.py": "35a3cebc1f513cbc18db05defe10a091d397bbe3a55b721adeb42051dc969a63",
+    "metrics.py": "04043deb9390a0d0f10404e937baa22a15e605cd6778f4528d948fc74232c595",
+    "run_experiments.py": "10b92beb3c850b3e1aee288b7d41e734fc322c92276d476954fa1397c0d0ddbe"
+  },
+  "finished_at_asia_jakarta": "2026-11-22T15:36:12+07:00",
+  "attempted": 432,
+  "passed": 432,
+  "timing_observations": 17280,
+  "memory_observations": 0,
+  "memory_failed": 0,
+  "distribution_note": "Distribution copy. Interpreter path redacted and input path keys relocated. Historical source_sha256 retained.",
+  "original_manifest_sha256": "9d731f0a2a1d03803d33a3e5549a99e1de74728c047388fb7a80d268744f8ae4",
+  "distributed_source_sha256": {
+    "analyze_results.py": "ce5f5fb369813b3caadf1dd5167123592c264f7824163fa8a14167c42141a357",
+    "brute_force.py": "9331866a31370bd2b99cfc64edde63e190aaa7087f20b7c8854c6ba4f36074cd",
+    "data_loader.py": "153fea3c2165688edba927d080fd452281092c7c058c1a728580a4a48844e944",
+    "dynamic_programming.py": "3bc4c79cdf876ab83508bf4129a0316a982d3f5ed54f15a0750b22d627279197",
+    "greedy.py": "0db3d22402e05b22ab8018ddf3fb8ef608056744ee6e65f4426da8bd5ab22357",
+    "main.py": "35a3cebc1f513cbc18db05defe10a091d397bbe3a55b721adeb42051dc969a63",
+    "metrics.py": "04043deb9390a0d0f10404e937baa22a15e605cd6778f4528d948fc74232c595",
+    "run_experiments.py": "b91d58e5dbbb4e0fd289de20e60940c35746b42aee5a7a60b763251cac7b26b5"
+  }
+}

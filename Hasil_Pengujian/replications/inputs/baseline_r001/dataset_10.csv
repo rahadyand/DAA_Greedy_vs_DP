@@ -1,0 +1,11 @@
+dataset_id,package_id,category,package_name,weight_kg,urgency_score,shortage_score,coverage_score,priority_score,data_source_type,scenario_id
+N010-R001-BASE,P001,shelter,Paket hunian darurat (segmen 1),13,5,2,3,370,simulated,S1
+N010-R001-BASE,P002,hygiene,Kit kebersihan (segmen 2),5,3,3,1,260,simulated,S1
+N010-R001-BASE,P003,hygiene,Kit kebersihan (segmen 3),7,4,1,3,290,simulated,S1
+N010-R001-BASE,P004,food,Paket pangan (segmen 1),14,2,2,1,180,simulated,S1
+N010-R001-BASE,P005,hygiene,Kit kebersihan (segmen 2),6,3,3,2,280,simulated,S1
+N010-R001-BASE,P006,food,Paket pangan (segmen 2),17,3,5,5,400,simulated,S1
+N010-R001-BASE,P007,household,Paket perlengkapan rumah tangga (segmen 3),4,1,3,4,220,simulated,S1
+N010-R001-BASE,P008,hygiene,Kit kebersihan (segmen 2),11,3,3,1,260,simulated,S1
+N010-R001-BASE,P009,shelter,Paket hunian darurat (segmen 3),20,4,4,5,420,simulated,S1
+N010-R001-BASE,P010,hygiene,Kit kebersihan (segmen 2),11,3,3,3,300,simulated,S1
