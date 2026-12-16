@@ -32,4 +32,32 @@ For small \(n\), enumerate every subset using combinations or bit masks. Recompu
 
 Additional invariants for a fixed objective include nondecreasing DP score as \(W\) increases, DP score at least the Greedy score for any validated pair, and agreement of both objectives with the all-fit score when priorities are nonnegative. Compare selected subsets when purposefully testing ties. Greedy skip behavior can change across capacities, so do not assume monotonicity of its objective. For technology-independent confidence, first run deterministic fixtures, then the exhaustive oracle cases, then a timed pilot with the generated files. Correctness gates timing interpretation.
 
-**Execution status.** Expected fixture optima were checked by independent subset enumeration. The core algorithms, their error paths and repeated timings await implementation.
+**Execution status.** Historical status: At the time this test plan was initially written, the expected fixture optima had been checked using independent subset enumeration. The core algorithms, error paths, and repeated timings were still awaiting implementation and execution.
+
+Final verification status (December 2, 2026): Subsequent implementation and verification results are documented in FINAL_SOURCE_CODE_AUDIT.md and Hasil_Pengujian/Ringkasan_Terverifikasi.md.
+
+All 14 unit tests passed, including independent oracle checks covering 100 randomized instances with n = 0–12.
+
+Dataset audit validated 48 conditions across four dataset sets.
+
+Primary benchmark: 48/48 scenarios passed, with 1,920 timing observations.
+
+Replication benchmark: 432/432 scenarios passed, with 17,280 timing observations.
+
+Combined results: 40 datasets, 480 passed scenarios, and 19,200 timing observations.
+
+Greedy achieved the optimal score in 158 of 480 combined conditions (32.92%).
+
+Combined median optimality gap was 0.478%, with a maximum gap of 10.476%.
+
+The median runtime ratio of Dynamic Programming to Greedy was 16.94× for the combined results.
+
+Six analysis graphs were generated and inspected.
+
+The final source package passed documented portability, archive integrity, and extraction checks.
+
+Known limitation: Installing Matplotlib 3.10.0 in a fresh virtual environment failed because the host could not resolve the PyPI DNS address. The audit reports that all 14 unit tests still passed in that environment.
+
+Verification note: This update is based on reviewing existing audit and benchmark documentation. It does not claim that the contributor independently executed the tests or experiments.
+
+The original fixture definitions, expected outputs, and independent oracle requirements remain unchanged.
