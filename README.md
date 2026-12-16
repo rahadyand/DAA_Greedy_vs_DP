@@ -135,6 +135,11 @@ Folder `Reproduksi/` diabaikan oleh Git agar data hasil pengulangan tidak tercam
 - [Audit akhir source code](FINAL_SOURCE_CODE_AUDIT.md)
 - [Catatan perubahan](SOURCE_CODE_CHANGELOG.md)
 
+## Kolaborasi dan kontribusi
+
+- [Panduan kontribusi dan alur kerja Git](CONTRIBUTING.md)
+- [Catatan tanggung jawab dan bukti kontribusi tim](CONTRIBUTORS.md)
+
 ---
 
 Proyek akademik DAA. Hasil dan keterbatasan penelitian perlu dipertimbangkan sebelum penerapan pada kondisi bantuan bencana nyata.
